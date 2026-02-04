@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Kuliner Nusantara</string>
+    <string name="share">Share Kuliner</string>
+
+    <string-array name="data_name">
+        <item>Rendang</item>
+        <item>Sate Ayam</item>
+        <item>Gado-Gado</item>
+        <item>Serabi Solo</item>
+        <item>Bakso Sapi</item>
+        <item>Nasi Goreng</item>
+        <item>Pecel Madiun</item>
+        <item>Martabak Telur</item>
+        <item>Klepon</item>
+        <item>Nasi Tumpeng</item>
+    </string-array>
+
+    <string-array name="data_description">
+        <item>Daging sapi bumbu rempah khas Minang.</item>
+        <item>Daging ayam bakar dengan saus kacang.</item>
+        <item>Salad sayur segar dengan bumbu kacang.</item>
+        <item>Pancake tradisional dari tepung beras.</item>
+        <item>Bola daging kenyal dengan kuah kaldu gurih.</item>
+        <item>Nasi tumis bumbu rempah khas Indonesia.</item>
+        <item>Sayuran rebus dengan sambal pecel pedas.</item>
+        <item>Adonan telur dan daging yang digoreng garing.</item>
+        <item>Kue bulat berisi gula merah tabur kelapa.</item>
+        <item>Nasi kuning berbentuk kerucut untuk perayaan.</item>
+    </string-array>
+
+    <array name="data_photo">
+        <item>@drawable/rendang</item>
+        <item>@drawable/sate</item>
+        <item>@drawable/gado</item>
+        <item>@drawable/serabi</item>
+        <item>@drawable/bakso</item>
+        <item>@drawable/nasgor</item>
+        <item>@drawable/pecel</item>
+        <item>@drawable/martabak</item>
+        <item>@drawable/klepon</item>
+        <item>@drawable/tumpeng</item>
+    </array>
+
+    <string-array name="data_detail">
+        <item>Rendang adalah masakan daging asli Indonesia yang berasal dari Minangkabau...</item>
+        <item>Sate Ayam adalah makanan khas Indonesia yang sangat populer...</item>
+        <item>Gado-gado merupakan salah satu makanan tradisional Indonesia...</item>
+        <item>Serabi Solo adalah jajanan pasar tradisional yang berasal dari Solo...</item>
+        <item>Bakso umumnya dibuat dari campuran daging sapi giling dan tepung tapioka...</item>
+        <item>Nasi goreng adalah hidangan nasi yang digoreng dan diaduk dalam minyak...</item>
+        <item>Pecel adalah makanan yang terdiri dari sayuran rebus yang disiram dengan sambal...</item>
+        <item>Martabak telur adalah camilan gurih yang terbuat dari adonan tepung terigu...</item>
+        <item>Klepon merupakan kue tradisional yang termasuk dalam kelompok jajanan pasar...</item>
+        <item>Nasi Tumpeng adalah cara penyajian nasi beserta lauk-pauknya dalam bentuk kerucut...</item>
+    </string-array>
+</resources>
